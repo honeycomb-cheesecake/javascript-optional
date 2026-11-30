@@ -9,7 +9,7 @@ interface Option<T> {
   id(): string;
 
   /**
-   * @returns `false` if optional value is `None` otherwise `true`.
+   * @returns `true` if the optional value is `None` otherwise `false`.
    */
   isEmpty(): boolean;
 
@@ -26,7 +26,7 @@ interface Option<T> {
   /**
    * Perform a function on the value if `Some`, otherwise do nothing.
    *
-   * @param func function to perform with the value if `Some`, or no-op if `None`..
+   * @param func function to perform with the value if `Some`, or no-op if `None`.
    */
   forEach(func: (value: T) => void): void;
 
@@ -65,14 +65,14 @@ interface Option<T> {
   /**
    * Retrieves the value if `Some` or `null` if `None`.
    *
-   * @returns @reurns the value if option is `Some` or the `null` if option is `None`.
+   * @returns the value if option is `Some` or the `null` if option is `None`.
    */
   getOrNull(): T | null;
 
   /**
    * Retrieves the value if `Some` or `undefined` if `None`.
    *
-   * @returns @reurns the value if option is `Some` or the `undefined` if option is `None`.
+   * @returns the value if option is `Some` or the `undefined` if option is `None`.
    */
   getOrUndefined(): T | undefined;
 
