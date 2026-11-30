@@ -9,6 +9,12 @@ jobs:
   build:
     name: Build and Publish Tagged Releases
     runs-on: ubuntu-latest
+    permissions:
+      contents: read        # check out the repository
+      actions: read         # dorny/test-reporter
+      checks: write         # test report check runs
+      pull-requests: write  # EnricoMi/publish-unit-test-result-action comments
+      id-token: write       # npm trusted publishing (OIDC)
     steps:
 
       - id: cde83915-687e-4aee-a242-4ae604b25b97
@@ -20,6 +26,8 @@ jobs:
         uses: actions/setup-node@v7
         with:
           node-version: 24
+          registry-url: https://registry.npmjs.org
+          package-manager-cache: false
 
       - id: ba2c602a-d5d9-4ffb-b52e-3be27121f31a
         name: Install Packages
@@ -52,6 +60,4 @@ jobs:
 
       - id: ba6a1793-a284-43fc-a65e-cb99ce5dff9e
         name: Publish Package
-        env:
-          NPM_REGISTRY_AUTHTOKEN: ${{ secrets.NPM_REGISTRY_AUTHTOKEN }}
         run: npm publish --access public
