@@ -6,12 +6,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.0.19] - 2026-11-30
+
 ### Added
 
-- JavaScript Option package from [honeycomb-cheesecake](https://github.com/honeycomb-cheesecake).
-- Project README.md from [honeycomb-cheesecake](https://github.com/honeycomb-cheesecake).
-- Project CHANGELOG.md conforming to the Keep a Changelog standard from [honeycomb-cheesecake](https://github.com/honeycomb-cheesecake).
-- GitHub Actions Continuous Deployment pipeline for releases to [npm](https://www.npmjs.com/) from [honeycomb-cheesecake](https://github.com/honeycomb-cheesecake).
 - Comprehensive test suite covering every exported function and both `Some`/`None` classes, with 100% statement, branch, function and line coverage, from [honeycomb-cheesecake](https://github.com/honeycomb-cheesecake).
 
 ### Changed
@@ -32,3 +30,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Resolved [GHSA-w5hq-g745-h8pq](https://github.com/advisories/GHSA-w5hq-g745-h8pq) in `uuid` (missing buffer bounds check in v3/v5/v6). This library only uses `v4()`, so it was not affected, but packages that depend on it no longer inherit the alert. From [honeycomb-cheesecake](https://github.com/honeycomb-cheesecake).
 - Resolved development-only advisories in the build and test toolchain, including [GHSA-67hx-6x53-jw92](https://github.com/advisories/GHSA-67hx-6x53-jw92) in `@babel/traverse`, from [honeycomb-cheesecake](https://github.com/honeycomb-cheesecake).
+
+## [0.0.1] - 2022-10-02
+
+### Added
+
+- JavaScript Option package from [honeycomb-cheesecake](https://github.com/honeycomb-cheesecake).
+- Project README.md from [honeycomb-cheesecake](https://github.com/honeycomb-cheesecake).
+- Project CHANGELOG.md conforming to the Keep a Changelog standard from [honeycomb-cheesecake](https://github.com/honeycomb-cheesecake).
+- GitHub Actions Continuous Deployment pipeline for releases to [npm](https://www.npmjs.com/) from [honeycomb-cheesecake](https://github.com/honeycomb-cheesecake).
+
+[Unreleased]: https://github.com/honeycomb-cheesecake/javascript-optional/compare/v0.0.19...HEAD
+[0.0.19]: https://github.com/honeycomb-cheesecake/javascript-optional/compare/v0.0.18...v0.0.19
+[0.0.1]: https://github.com/honeycomb-cheesecake/javascript-optional/releases/tag/v0.0.1
