@@ -10,7 +10,7 @@
   "scripts": {
     "clear": "echo \"Clearing output directory.\" && rm -rf dist",
     "dist": "npm run clear && echo \"Creating distribution.\" && tsc",
-    "test": "./node_modules/.bin/jest"
+    "test": "jest"
   },
   "repository": {
     "type": "git",
