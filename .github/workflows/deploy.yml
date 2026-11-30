@@ -18,6 +18,8 @@ jobs:
       - id: d5aaeaee-6044-45bc-a3d3-db6dcf443c40
         name: Setup Node.js Environment
         uses: actions/setup-node@v3
+        with:
+          node-version: 24
 
       - id: ba2c602a-d5d9-4ffb-b52e-3be27121f31a
         name: Install Packages
