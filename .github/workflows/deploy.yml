@@ -13,11 +13,11 @@ jobs:
 
       - id: cde83915-687e-4aee-a242-4ae604b25b97
         name: Check Out Repository
-        uses: actions/checkout@v3
+        uses: actions/checkout@v7
 
       - id: d5aaeaee-6044-45bc-a3d3-db6dcf443c40
         name: Setup Node.js Environment
-        uses: actions/setup-node@v3
+        uses: actions/setup-node@v7
         with:
           node-version: 24
 
@@ -31,7 +31,7 @@ jobs:
 
       - id: a1081814-c6ff-44d1-99ac-8962f5e1666a
         name: Publish Test Report 1
-        uses: dorny/test-reporter@v1
+        uses: dorny/test-reporter@v3
         if: success() || failure()
         with:
           name: Jest Tests
